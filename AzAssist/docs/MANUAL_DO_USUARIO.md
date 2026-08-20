@@ -117,6 +117,8 @@ Ocorre quando um chamado é bloqueado para o seu usuário (atribuído a você).
 ### 6.3 Nova Interação do Cliente (`CUSTOMER_INTERACTION`)
 Disparada quando o cliente adiciona uma nota ou envia um e-mail de resposta em um chamado que está na sua interseção (desbloqueado ou atribuído a você). Este evento anula o silenciamento local do chamado, forçando uma nova leitura.
 
+![Alerta de Chamado com interação recente](imgs/nova_interacao.png)
+
 ### 6.4 Chamado Inativo (`TICKET_IDLE`)
 Disparado para chamar sua atenção quando um ticket de sua responsabilidade está ocioso há muito tempo:
 - O primeiro alerta ocorre ao atingir **15 minutos** sem novas interações de trabalho.
