@@ -1,0 +1,59 @@
+# Environment & Secrets
+.env
+
+# Python Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller Build Output
+build/
+dist/
+*.spec
+
+# Local State & Cache Data
+tickets_state.json
+processed_tickets.json
+logs/
+
+# IDE & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+# PHP Legacy Files
+*.php
+user_config.json
+
+legacy/
+
+# AzAssist/docs/
+AzAssist/.agent/
+AzAssist/.storage/
+AzAssist/context/
+AzAssist/tests/
+.git - copia/
+
+# Ignorar arquivos Markdown, exceto o README.md
+*.md
+!README.md
+
+# ==============================================================================
+# PROVISÓRIO: Ignorar tudo exceto o README.md e a pasta AzAssist/docs
+# (Apague ou comente esta seção inteira depois para voltar a rastrear outros arquivos)
+# ==============================================================================
+/*
+!/README.md
+!/.gitignore
+!/AzAssist/
+/AzAssist/*
+/AzAssist/.env.example
+!/AzAssist/docs/
+!/AzAssist/docs/**
