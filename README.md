@@ -7,7 +7,7 @@ A aplicação monitora filas específicas e emite alertas visuais e sonoros inst
 ---
 
 > 📖 **Links Rápidos para Documentação:**
-> - [Manual do Usuário (Passo a Passo)](AzAssist/docs/MANUAL_DO_USUARIO.md)
+> - [Manual do Usuário (Passo a Passo)](AzAssist/docs/manual_do_usuario.md)
 > - [Documentação Técnica (Regras de Negócio)](AzAssist/docs/documentacao_tecnica.md)
 
 ---
@@ -33,8 +33,8 @@ O projeto adota uma arquitetura modular baseada em camadas dentro do diretório 
 AzAssist/
 ├── docs/                       # Manual do usuário, PDFs e especificações
 │   ├── imgs/                   # Capturas de tela do manual
-│   ├── MANUAL_DO_USUARIO.md    # Guia passo a passo ilustrado
-│   ├── MANUAL_DO_USUARIO.pdf   # Versão para impressão do manual
+│   ├── manual_do_usuario.md    # Guia passo a passo ilustrado
+│   ├── manual_do_usuario.pdf   # Versão para impressão do manual
 │   └── documentacao_tecnica.md # Especificações e regras de negócio
 ├── scripts/
 │   └── sentinel.py             # Script de linting e auditoria de segredos
@@ -119,6 +119,6 @@ python AzAssist/scripts/sentinel.py
 ## 📖 Documentações de Referência
 
 Abaixo estão listados os links de apoio para uso e manutenção técnica do sistema:
-- 📑 **Manual do Usuário Ilustrado:** [MANUAL_DO_USUARIO.md](AzAssist/docs/MANUAL_DO_USUARIO.md)
-- 🖨️ **Manual do Usuário em PDF:** [MANUAL_DO_USUARIO.pdf](AzAssist/docs/MANUAL_DO_USUARIO.pdf)
+- 📑 **Manual do Usuário Ilustrado:** [manual_do_usuario.md](AzAssist/docs/manual_do_usuario.md)
+- 🖨️ **Manual do Usuário em PDF:** [manual_do_usuario.pdf](AzAssist/docs/manual_do_usuario.pdf)
 - 🛠️ **Documentação Técnica & Regras de Negócio:** [documentacao_tecnica.md](AzAssist/docs/documentacao_tecnica.md)
