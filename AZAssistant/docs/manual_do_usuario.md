@@ -1,20 +1,20 @@
-# Az Assist — Manual do Usuário
+# AZ Assistant — Manual do Usuário
 
-Bem-vindo ao manual do usuário do **Az Assist**. Este guia descreve as funcionalidades da aplicação e orienta como utilizá-la no dia a dia para o monitoramento de chamados no sistema OTRS.
+Bem-vindo ao manual do usuário do **AZ Assistant**. Este guia descreve as funcionalidades da aplicação e orienta como utilizá-la no dia a dia para o monitoramento de chamados no sistema OTRS.
 
 ---
 
-## 1. Apresentação do Az Assist
+## 1. Apresentação do AZ Assistant
 
-O **Az Assist** é um assistente de produtividade desktop desenvolvido para auxiliar analistas de suporte e NOC (Network Operations Center). Ele monitora ativamente as filas do OTRS e gera alertas instantâneos (visuais e sonoros) sempre que eventos críticos ocorrem, como novos chamados na fila, atribuições de chamados a você ou novas interações de clientes.
+O **AZ Assistant** é um assistente de produtividade desktop desenvolvido para auxiliar analistas de suporte e NOC (Network Operations Center). Ele monitora ativamente as filas do OTRS e gera alertas instantâneos (visuais e sonoros) sempre que eventos críticos ocorrem, como novos chamados na fila, atribuições de chamados a você ou novas interações de clientes.
 
-Com o Az Assist, você não precisa atualizar constantemente a página web do OTRS, diminuindo o tempo de resposta e evitando violações de SLA de incidentes críticos.
+Com o AZ Assistant, você não precisa atualizar constantemente a página web do OTRS, diminuindo o tempo de resposta e evitando violações de SLA de incidentes críticos.
 
 ---
 
 ## 2. Configurações Iniciais
 
-Antes de iniciar a aplicação, verifique se o arquivo `.env` na raiz do diretório `AzAssist/src/` está preenchido com as configurações do servidor OTRS:
+Antes de iniciar a aplicação, verifique se o arquivo `.env` na raiz do diretório `AZAssistant/src/` está preenchido com as configurações do servidor OTRS:
 - `OTRS_HOST`: Endereço da API do OTRS (ex: `https://servicedesk.azcorp.tech/otrs`).
 - `OTRS_WEBSERVICE`: Nome do webservice cadastrado (padrão: `ZabbixIntegrator`).
 - `INTERVAL_SEC`: Tempo padrão de contagem para cada checagem automática (ex: 60 segundos).
@@ -38,7 +38,7 @@ Ao iniciar a aplicação, a tela de login será exibida. Insira suas credenciais
 
 ## 4. Painel Principal (Dashboard)
 
-Após realizar o login com sucesso, você terá acesso à dashboard principal do Az Assist. Esta tela exibe a listagem de chamados ativos nas filas monitoradas e painéis de controle rápido.
+Após realizar o login com sucesso, você terá acesso à dashboard principal do AZ Assistant. Esta tela exibe a listagem de chamados ativos nas filas monitoradas e painéis de controle rápido.
 
 ![Dashboard Principal (Home)](imgs/home.png)
 
@@ -102,7 +102,7 @@ O aplicativo formata automaticamente links de incidentes de monitoramento no cor
 
 ## 6. Alertas e Notificações
 
-O Az Assist gera notificações sonoras e alertas visuais temporários (Corner Toast) no canto inferior esquerdo da tela para quatro eventos principais:
+O AZ Assistant gera notificações sonoras e alertas visuais temporários (Corner Toast) no canto inferior esquerdo da tela para quatro eventos principais:
 
 ### 6.1 Novo Chamado na Fila (`NEW_TICKET`)
 Ocorre quando um chamado sem atendente (`lock == "unlock"`) entra em uma das filas monitoradas.
@@ -136,18 +136,18 @@ Ao clicar no botão de fechar (`X`) da janela principal, o aplicativo não é en
 ![Notificação ao Minimizar](imgs/AzMinimizado.png)
 
 ### Ícone da Bandeja (System Tray):
-O ícone do Az Assist permanecerá visível na área de notificações do Windows:
+O ícone do AZ Assistant permanecerá visível na área de notificações do Windows:
 - 🔵 **Badge Azul:** Sem chamados pendentes imediatos.
 - 🔴 **Badge Vermelho:** Existem novos chamados desbloqueados pendentes de visualização.
 
 ![Notificação de ícone na bandeja](imgs/Notificacao_Bandeira.png)
 
 ### Menu de Acesso Rápido:
-Clique com o **botão direito** sobre o ícone do Az Assist na bandeja para abrir as opções rápidas:
+Clique com o **botão direito** sobre o ícone do AZ Assistant na bandeja para abrir as opções rápidas:
 
 ![Menu Rápido da Bandeja](imgs/Menu_Pomodoro.png)
 
-- **Abrir AZ Assist:** Restaura e exibe a tela principal do aplicativo.
+- **Abrir AZ Assistant:** Restaura e exibe a tela principal do aplicativo.
 - **Checar Fila Agora:** Força uma sincronização instantânea em segundo plano.
 - **Sair da Conta:** Efetua o logout do usuário atual.
-- **Fechar Aplicação:** Encerra definitivamente o Az Assist e finaliza todos os processos do sistema.
+- **Fechar Aplicação:** Encerra definitivamente o AZ Assistant e finaliza todos os processos do sistema.
