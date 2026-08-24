@@ -34,11 +34,11 @@ user_config.json
 
 legacy/
 
-# AzAssist/docs/
-AzAssist/.agent/
-AzAssist/.storage/
-AzAssist/context/
-AzAssist/tests/
+# Exclusões do AZAssistant
+AZAssistant/.agent/
+AZAssistant/.storage/
+AZAssistant/context/
+AZAssistant/tests/
 .git - copia/
 
 # Ignorar arquivos Markdown, exceto o README.md
@@ -46,14 +46,14 @@ AzAssist/tests/
 !README.md
 
 # ==============================================================================
-# PROVISÓRIO: Ignorar tudo exceto o README.md e a pasta AzAssist/docs
+# PROVISÓRIO: Ignorar tudo exceto o README.md e a pasta AZAssistant/docs
 # (Apague ou comente esta seção inteira depois para voltar a rastrear outros arquivos)
 # ==============================================================================
 /*
 !/README.md
 !/.gitignore
-!/AzAssist/
-/AzAssist/*
-/AzAssist/.env.example
-!/AzAssist/docs/
-!/AzAssist/docs/**
+!/AZAssistant/
+/AZAssistant/*
+!/AZAssistant/.env.example
+!/AZAssistant/docs/
+!/AZAssistant/docs/**

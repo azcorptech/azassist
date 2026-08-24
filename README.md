@@ -1,14 +1,14 @@
-# Az Assist — Assistente NOC e Monitoramento OTRS
+# AZ Assistant — Assistente NOC e Monitoramento OTRS
 
-O **Az Assist** é um assistente de produtividade desktop e daemon CLI projetado para otimizar o acompanhamento de chamados ativos no sistema de suporte **OTRS** em tempo real, auxiliando analistas a evitarem violações de SLA de incidentes críticos.
+O **AZ Assistant** é um assistente de produtividade desktop e daemon CLI projetado para otimizar o acompanhamento de chamados ativos no sistema de suporte **OTRS** em tempo real, auxiliando analistas a evitarem violações de SLA de incidentes críticos.
 
 A aplicação monitora filas específicas e emite alertas visuais e sonoros instantâneos sempre que novos chamados entram nas filas monitoradas, quando chamados são atribuídos ao atendente ou quando há novas mensagens de clientes.
 
 ---
 
 > 📖 **Links Rápidos para Documentação:**
-> - [Manual do Usuário (Passo a Passo)](AzAssist/docs/manual_do_usuario.md)
-> - [Documentação Técnica (Regras de Negócio)](AzAssist/docs/documentacao_tecnica.md)
+> - [Manual do Usuário (Passo a Passo)](AZAssistant/docs/manual_do_usuario.md)
+> - [Documentação Técnica (Regras de Negócio)](AZAssistant/docs/documentacao_tecnica.md)
 
 ---
 
@@ -27,10 +27,10 @@ A aplicação monitora filas específicas e emite alertas visuais e sonoros inst
 
 ## 📂 Estrutura do Projeto
 
-O projeto adota uma arquitetura modular baseada em camadas dentro do diretório `AzAssist/`:
+O projeto adota uma arquitetura modular baseada em camadas dentro do diretório `AZAssistant/`:
 
 ```
-AzAssist/
+AZAssistant/
 ├── docs/                       # Manual do usuário, PDFs e especificações
 │   ├── imgs/                   # Capturas de tela do manual
 │   ├── manual_do_usuario.md    # Guia passo a passo ilustrado
@@ -74,7 +74,7 @@ pip install customtkinter pillow requests pystray flask pyinstaller reportlab
 ```
 
 ### Configuração do Arquivo `.env`
-Crie ou configure o arquivo `AzAssist/src/.env` com as definições básicas da API:
+Crie ou configure o arquivo `AZAssistant/src/.env` com as definições básicas da API:
 ```env
 OTRS_HOST=https://servicedesk.azcorp.tech/otrs
 OTRS_WEBSERVICE=ZabbixIntegrator
@@ -91,27 +91,27 @@ APP_VERSION=1.1.0
 ### 1. Aplicação Desktop (Interface Gráfica)
 Inicie a dashboard gráfica principal por meio de:
 ```bash
-python AzAssist/src/main.py
+python AZAssistant/src/main.py
 ```
 
 ### 2. Monitor CLI (Daemon de Console)
 Para acompanhar e visualizar logs de novos chamados diretamente no terminal de comandos:
 ```bash
-python AzAssist/src/listener.py
+python AZAssistant/src/listener.py
 ```
 
 ### 3. Servidor de API (Flask)
 Caso queira subir o servidor de serviços local em Flask:
 ```bash
-python AzAssist/src/server.py
+python AZAssistant/src/server.py
 ```
 
 ---
 
 ## 🛡️ Auditoria e Qualidade
-O script `AzAssist/scripts/sentinel.py` realiza auditoria automatizada em busca de segredos expostos (como chaves AWS e tokens de API) e executa ferramentas de integridade do código:
+O script `AZAssistant/scripts/sentinel.py` realiza auditoria automatizada em busca de segredos expostos (como chaves AWS e tokens de API) e executa ferramentas de integridade do código:
 ```bash
-python AzAssist/scripts/sentinel.py
+python AZAssistant/scripts/sentinel.py
 ```
 
 ---
@@ -119,6 +119,6 @@ python AzAssist/scripts/sentinel.py
 ## 📖 Documentações de Referência
 
 Abaixo estão listados os links de apoio para uso e manutenção técnica do sistema:
-- 📑 **Manual do Usuário Ilustrado:** [manual_do_usuario.md](AzAssist/docs/manual_do_usuario.md)
-- 🖨️ **Manual do Usuário em PDF:** [manual_do_usuario.pdf](AzAssist/docs/manual_do_usuario.pdf)
-- 🛠️ **Documentação Técnica & Regras de Negócio:** [documentacao_tecnica.md](AzAssist/docs/documentacao_tecnica.md)
+- 📑 **Manual do Usuário Ilustrado:** [manual_do_usuario.md](AZAssistant/docs/manual_do_usuario.md)
+- 🖨️ **Manual do Usuário em PDF:** [manual_do_usuario.pdf](AZAssistant/docs/manual_do_usuario.pdf)
+- 🛠️ **Documentação Técnica & Regras de Negócio:** [documentacao_tecnica.md](AZAssistant/docs/documentacao_tecnica.md)
